@@ -18,7 +18,7 @@ class JsonObjectConst : public detail::VariantOperators<JsonObjectConst> {
  public:
   using iterator = JsonObjectConstIterator;
 
-  // Creates an unbound reference.
+  // Creates an unbound reference
   JsonObjectConst() {}
 
   // INTERNAL USE ONLY
